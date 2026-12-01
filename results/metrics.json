@@ -1,0 +1,25 @@
+{
+  "model": "YOLOv8n fine-tuned from COCO weights",
+  "test_split": "provided test split (held out from training)",
+  "test_mAP50": 0.8397,
+  "test_mAP50_95": 0.5965,
+  "test_precision": 0.8967,
+  "test_recall": 0.7778,
+  "epochs": 30,
+  "imgsz": 640,
+  "train_minutes_cpu": 59.4,
+  "split_stats": {
+    "train": {
+      "images": 685,
+      "boxes": 847
+    },
+    "val": {
+      "images": 120,
+      "boxes": 144
+    },
+    "test": {
+      "images": 184,
+      "boxes": 225
+    }
+  }
+}
