@@ -67,6 +67,6 @@ python src/train.py --data data/yolo/data.yaml --epochs 30 --out results
 
 ## Author
 
-**Ahmed Ashraf AbdelTawab**, AI Engineer · [LinkedIn](https://www.linkedin.com/in/ahmed-ashraf-aa00b5304) · [Kaggle](https://www.kaggle.com/ahmedashraf299)
+**Ahmed Ashraf AbdelTawab**, AI Engineer · [LinkedIn](https://www.linkedin.com/in/ahmed-ashraf-ai) · [Kaggle](https://www.kaggle.com/ahmedashraf299)
 
 MIT License.
